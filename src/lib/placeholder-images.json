@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "chiba-castle",
+      "description": "Historical representation of Chiba area castle",
+      "imageUrl": "https://picsum.photos/seed/chiba1/1200/400",
+      "imageHint": "historical castle"
+    },
+    {
+      "id": "earthquake-map",
+      "description": "Conceptual earthquake intensity map",
+      "imageUrl": "https://picsum.photos/seed/quake/800/600",
+      "imageHint": "seismic map"
+    }
+  ]
 }
